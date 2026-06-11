@@ -1,0 +1,15 @@
+@"
+# Backend
+target/
+*.class
+*.jar
+
+# Frontend
+node_modules/
+dist/
+.angular/
+
+# IDE
+.vscode/
+.idea/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
